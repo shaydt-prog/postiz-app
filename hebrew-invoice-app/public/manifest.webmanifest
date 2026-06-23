@@ -1,0 +1,21 @@
+{
+  "name": "חשבוניות — עוסק פטור",
+  "short_name": "חשבוניות",
+  "description": "הפקת חשבונית עסקה / קבלה לעוסק פטור",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#1d4ed8",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
